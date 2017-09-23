@@ -1,0 +1,47 @@
+## System
+
+* [Docker](http://docs.docker.io/installation/mac/)
+* [Flux](https://justgetflux.com/)
+* [Paragon NTFS](http://www.paragon-software.com/home/ntfs-mac/download.html)
+* [Scroll Reverser](http://pilotmoon.com/scrollreverser/)
+
+## Design
+
+* [Balsamiq](http://balsamiq.com/download)
+* [ImageAlpha](http://pngmini.com)
+* [ImageOptim](http://imageoptim.com)
+* [Wasted](http://wasted.werk01.de)
+
+## Tools
+
+* [Charles Proxy](http://www.charlesproxy.com/download/)
+* [Commander One](http://mac.eltima.com/terminal-emulator-mac.html)
+* [Cyberduck](http://cyberduck.io)
+* [Flycut](https://itunes.apple.com/us/app/flycut-clipboard-manager/id442160987?mt=12)
+* [HexFiend](http://ridiculousfish.com/hexfiend/)
+* [iTerm 2](http://www.iterm2.com/downloads.html)
+* [LICEcap](http://cockos.com/licecap/)
+* [Postman](https://www.getpostman.com/app/download/osx64)
+* [SourceTree](http://www.sourcetreeapp.com/)
+* [SVG2Keynote](http://www.christianholz.net/keynote_utilities.html#svg2keynote)
+* [Transmission](http://www.transmissionbt.com/download/)
+* [VLC](http://www.videolan.org/vlc/download-macosx.html)
+
+## Development
+
+* [Xcode + Command Line Tools](http://developer.apple.com/technologies/xcode.html)
+* [Homebrew](http://mxcl.github.com/homebrew/)
+```
+    brew update
+    brew cask install java sublime-text atom
+    brew install curl wget tmux p7zip ssh-copy-id nodejs go gettext
+    npm install -g jshint csslint bower
+    pip install --upgrade pip
+    pip install virtualenv autoenv pylint ansible
+    gem install haml sass
+    brew install fish
+    echo "/usr/local/bin/fish" >> /etc/shells
+    chsh -s /usr/local/bin/fish
+    git config --global credential.helper osxkeychain
+    set -U fish_user_paths /usr/local/Cellar/gettext/0.19.8.1/bin $fish_user_paths
+```
