@@ -4,6 +4,9 @@
 * [Flux](https://justgetflux.com/)
 * [Paragon NTFS](http://www.paragon-software.com/home/ntfs-mac/download.html)
 * [Scroll Reverser](http://pilotmoon.com/scrollreverser/)
+```
+defaults write -g ApplePressAndHoldEnabled -bool false
+```
 
 ## Design
 
