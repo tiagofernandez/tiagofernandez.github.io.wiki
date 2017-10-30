@@ -1,6 +1,10 @@
 ## System
 
 * [Docker](http://docs.docker.io/installation/mac/)
+```
+wget https://github.com/jwilder/docker-squash/releases/download/v0.2.0/docker-squash-darwin-amd64-v0.2.0.tar.gz
+sudo tar -C /usr/local/bin -xzvf docker-squash-darwin-amd64-v0.2.0.tar.gz
+```
 * [Flux](https://justgetflux.com/)
 * [Paragon NTFS](http://www.paragon-software.com/home/ntfs-mac/download.html)
 * [Scroll Reverser](http://pilotmoon.com/scrollreverser/)
@@ -37,8 +41,7 @@ defaults write -g ApplePressAndHoldEnabled -bool false
 ```
     brew update
     brew cask install java sublime-text atom
-    brew install curl wget tmux p7zip ssh-copy-id nodejs go gettext
-    npm install -g jshint csslint bower
+    brew install curl wget nano p7zip ssh-copy-id nodejs go gettext
     pip install --upgrade pip
     pip install virtualenv autoenv pylint ansible
     gem install haml sass
