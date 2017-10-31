@@ -41,7 +41,7 @@ defaults write -g ApplePressAndHoldEnabled -bool false
 ```
     brew update
     brew cask install java sublime-text atom
-    brew install curl wget nano p7zip ssh-copy-id nodejs go gettext gnu-tar
+    brew install curl wget nano p7zip ssh-copy-id nodejs go gettext gnu-tar zeromq
     pip install --upgrade pip
     pip install virtualenv autoenv pylint ansible
     gem install haml sass
