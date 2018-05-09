@@ -37,7 +37,7 @@ defaults write -g ApplePressAndHoldEnabled -bool false
 ```
     brew update
     brew cask install java sublime-text atom
-    brew install curl wge p7zip ssh-copy-id gettext
+    brew install curl wget p7zip ssh-copy-id gettext
     pip install --upgrade pip
     pip install virtualenv autoenv ansible
     brew install fish
