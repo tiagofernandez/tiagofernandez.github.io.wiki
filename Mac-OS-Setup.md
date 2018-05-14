@@ -1,10 +1,10 @@
 ## System
 
 * [Docker](http://docs.docker.io/installation/mac/)
-* [Flux](https://justgetflux.com/)
 * [Paragon NTFS](http://www.paragon-software.com/home/ntfs-mac/download.html)
 * [Scroll Reverser](http://pilotmoon.com/scrollreverser/)
 ```
+defaults write com.apple.finder AppleShowAllFiles YES
 defaults write -g ApplePressAndHoldEnabled -bool false
 ```
 
@@ -38,11 +38,13 @@ defaults write -g ApplePressAndHoldEnabled -bool false
     brew update
     brew cask install java sublime-text atom
     brew install curl wget p7zip ssh-copy-id gettext
-    pip install --upgrade pip
-    pip install virtualenv autoenv ansible
+
     brew install fish
     echo "/usr/local/bin/fish" >> /etc/shells
     chsh -s /usr/local/bin/fish
-    git config --global credential.helper osxkeychain
     set -U fish_user_paths /usr/local/Cellar/gettext/0.19.8.1/bin $fish_user_paths
+
+    pip install --upgrade pip
+    pip install virtualenv autoenv ansible
+    git config --global credential.helper osxkeychain
 ```
