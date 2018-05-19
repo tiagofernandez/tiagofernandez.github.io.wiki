@@ -47,4 +47,6 @@ defaults write -g ApplePressAndHoldEnabled -bool false
     pip install --upgrade pip
     pip install virtualenv autoenv ansible
     git config --global credential.helper osxkeychain
+
+    ln -sv "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" /usr/local/bin/subl
 ```
