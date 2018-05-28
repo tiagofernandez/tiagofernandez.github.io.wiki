@@ -33,6 +33,7 @@ defaults write -g ApplePressAndHoldEnabled -bool false
 ## Development
 
 * [Xcode + Command Line Tools](http://developer.apple.com/technologies/xcode.html)
+* [ksdiff](https://www.kaleidoscopeapp.com/ksdiff2)
 * [Homebrew](http://mxcl.github.com/homebrew/)
 ```
     brew update
