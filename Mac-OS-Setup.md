@@ -23,6 +23,7 @@ defaults write -g ApplePressAndHoldEnabled -bool false
 * [Flycut](https://itunes.apple.com/us/app/flycut-clipboard-manager/id442160987?mt=12)
 * [HexFiend](http://ridiculousfish.com/hexfiend/)
 * [iTerm 2](http://www.iterm2.com/downloads.html)
+* [Itsycal](https://www.mowglii.com/itsycal/)
 * [LICEcap](http://cockos.com/licecap/)
 * [Postman](https://www.getpostman.com/app/download/osx64)
 * [SourceTree](http://www.sourcetreeapp.com/)
