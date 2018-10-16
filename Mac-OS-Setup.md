@@ -28,6 +28,7 @@ defaults write -g ApplePressAndHoldEnabled -bool false
 * [Postman](https://www.getpostman.com/app/download/osx64)
 * [SourceTree](http://www.sourcetreeapp.com/)
 * [SVG2Keynote](http://www.christianholz.net/keynote_utilities.html#svg2keynote)
+* [Spectacle](https://www.spectacleapp.com/)
 * [Transmission](http://www.transmissionbt.com/download/)
 * [VLC](http://www.videolan.org/vlc/download-macosx.html)
 
