@@ -48,7 +48,7 @@ defaults write -g ApplePressAndHoldEnabled -bool false
     set -U fish_user_paths /usr/local/Cellar/gettext/0.19.8.1/bin $fish_user_paths
 
     pip install --upgrade pip
-    pip install virtualenv autoenv ansible
+    pip install virtualenv autoenv ansible bpython
     git config --global credential.helper osxkeychain
 
     ln -sv "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" /usr/local/bin/subl
