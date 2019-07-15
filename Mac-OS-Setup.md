@@ -34,6 +34,7 @@ defaults write -g ApplePressAndHoldEnabled -bool false
 
 ## Development
 
+* [FiraCode](https://github.com/tonsky/FiraCode/wiki)
 * [Xcode + Command Line Tools](http://developer.apple.com/technologies/xcode.html)
 * [ksdiff](https://www.kaleidoscopeapp.com/ksdiff2)
 * [Homebrew](http://mxcl.github.com/homebrew/)
