@@ -40,8 +40,8 @@ defaults write -g ApplePressAndHoldEnabled -bool false
 * [Homebrew](http://mxcl.github.com/homebrew/)
 ```
     brew update
-    brew cask install java sublime-text git-secrets
-    brew install curl wget p7zip ssh-copy-id gettext
+    brew cask install java sublime-text
+    brew install curl wget p7zip ssh-copy-id gettext denisidoro/tools/navi
 
     brew install fish
     echo "/usr/local/bin/fish" >> /etc/shells
