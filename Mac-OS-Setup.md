@@ -41,7 +41,7 @@ defaults write -g ApplePressAndHoldEnabled -bool false
 ```
     brew update
     brew cask install java sublime-text
-    brew install curl wget p7zip ssh-copy-id gettext denisidoro/tools/navi
+    brew install curl wget p7zip ssh-copy-id gettext denisidoro/tools/navi thefuck
 
     brew install fish
     echo "/usr/local/bin/fish" >> /etc/shells
