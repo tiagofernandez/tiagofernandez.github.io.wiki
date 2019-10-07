@@ -54,3 +54,7 @@ defaults write -g ApplePressAndHoldEnabled -bool false
 
     ln -sv "/Applications/Sublime Text.app/Contents/SharedSupport/bin/subl" /usr/local/bin/subl
 ```
+
+## More
+
+* [Open-Source](https://github.com/serhii-londar/open-source-mac-os-apps)
